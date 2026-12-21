@@ -34,16 +34,16 @@ I'm a Principal Systems Engineer from <img src="https://static.dwcdn.net/css/fla
     <p>
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#42](https://github.com/hashinbox/hashinbox/pull/42#issuecomment-7918571768) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-2. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7906537466) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-3. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7861375373) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-4. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7861164765) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-5. 💪 Opened PR [#42](https://github.com/hashinbox/hashinbox/pull/42) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-6. 🎉 Merged PR [#17](https://github.com/hashinbox/hashinbox/pull/17) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-7. 🗣 Commented on [#17](https://github.com/hashinbox/hashinbox/pull/17#issuecomment-7729905645) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-8. 💪 Opened PR [#24](https://github.com/hashinbox/hashinbox/pull/24) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-9. 🗣 Commented on [#23](https://github.com/hashinbox/hashinbox/pull/23#issuecomment-7687139654) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
-10. 🗣 Commented on [#23](https://github.com/hashinbox/hashinbox/pull/23#issuecomment-7687046824) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+1. ℹ️ Assigned PR [#42](https://github.com/hashinbox/hashinbox/pull/42) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+2. ℹ️ Assigned PR [#43](https://github.com/hashinbox/hashinbox/pull/43) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+3. ℹ️ Assigned PR [#44](https://github.com/hashinbox/hashinbox/pull/44) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+4. 💪 Opened PR [#44](https://github.com/hashinbox/hashinbox/pull/44) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+5. 💪 Opened PR [#43](https://github.com/hashinbox/hashinbox/pull/43) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+6. 🗣 Commented on [#42](https://github.com/hashinbox/hashinbox/pull/42#issuecomment-7918571768) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+7. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7906537466) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+8. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7861375373) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+9. 🗣 Commented on [#14](https://github.com/hashinbox/hashinbox/issues/14#issuecomment-7861164765) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
+10. 💪 Opened PR [#42](https://github.com/hashinbox/hashinbox/pull/42) in [hashinbox/hashinbox](https://github.com/hashinbox/hashinbox)
 <!--END_SECTION:activity-->
   </p>
 </details>
